@@ -1,3 +1,4 @@
+![facebook hesap silme](http://2.bp.blogspot.com/-s675CpQshAg/U8bx9vliKhI/AAAAAAAAB-8/KtTNtKEuV5g/s1600/Facebook-hesap-silme-linki.jpg)
 Günümüzün insanının sosyal platform üzerinde en çok ziyaret ettiği site olan Facebook, 4 Şubat 2004 tarihinde Harvard Üniversi öğrencisi Mark Zuckerberg öncülüğünde kurulmuştur.
 **Facebook** amaç olarak, insanların birbirleriyle iletişim kurabilmesini ve bilgi alışverişinde bulunabilmesini destekleyerek bu süre zarfında insanların etkileşimde kalmasını sağlamaktır.
 
