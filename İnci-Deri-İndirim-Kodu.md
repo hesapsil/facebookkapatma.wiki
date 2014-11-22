@@ -1,0 +1,7 @@
+
+İnci Deriden yapacağınız 150TL ve üzeri alışverişlerinizde %10 indirim sağlana inci indirim kuponu ücretsiz olarak sizleri bekliyor.
+1917 yılında İstanbul’da hikayesi başlayan inci deri, zincirin ilk halkası küçük bir lostra salonunda başlamıştır. Bu mütevazı salon birkaç yıl sonra çocuk ayakkabıları ve ev terlikleri satan bir mağazaya dönüştü. Kaliteli ayakkabılarıyla öne çıkan bu mağaza, gittikçe daha çok tercih edildi, tüketicilerine 30 yıl hizmet verdi. İnci mağazasının temel felsefesini “müşteri memnuniyeti” olarak belirlemiştir. Ahmet Nuri Kızıltaş’ın felsefesiyle yürüyen İnci, kısa sürede sektörün öncüleri arasına girdi. İnci Fatih ile başlayan bu gelişim, İnci’yi nesiller boyunca aranan bir marka haline getirdi. 1980′lerin başında 3. kuşağın yönetime katılmasıyla, marka daha da modernleşti. Yeni kadro, İnci’yi ulusal pazarda geliştirmeye ve global pazarlara açmakta gecikmedi.
+İnci Deri : ayakkabı ve çanta kreasyonlarında İtalyan tasarımcılarla çalışmakta, tüm ürünlerinde şıklık ve tasarımın öne çıktığı İnci Deri’nin online alışverişlerinde kullanabileceğiniz “İnci Deri İndirim Kuponu” “[İnci Deri İndirim Kodu](http://www.guncelkupon.com/inci-deri-indirim-kodu/)” sistemizde bulunmaktadır. Türkiye’nin lider ayakkabı ve çanta firması olan İnci’nin indirim kuponlarını siz değerli ziyaretçilerize ücretsiz olarak sunmaktayız. Umarız ki, İnci indirim kodları ile alacağınız İnci ayakkabı ve çantaları iyi günlerde kullanırsınız.
+
+
+![](http://www.guncelkupon.com/wp-content/uploads/inci_deri_indirim_kodu.jpg)
