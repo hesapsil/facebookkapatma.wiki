@@ -1,0 +1,5 @@
+
+Avantaj Kozmetik,kişisel bakım, parfüm, makyaj kategorilerindeki seçkin markaları sizlere sunarken, tasarımcıların özenle seçilmiş parçalarından oluşan çok özel takı kategorisi ile son trendleri müşterileriyle buluşturuyor.%100 orijinal ürünler ve üstün hizmet kalitesiyle alışverişin en avantajlı halini deneyimlemek için hemen Tıklayın!
+Her zaman en iyiyi müşterilerine sunan ve müşteri memnuniyetini en önde tutan Avantaj Kozmetik, Parfüm ve Makyaj grubunda Dünyaca ünlü markaları, en uygun fiyatlarla ve en yüksek hizmet kalitesiyle sizlere en kısa sürede ulaştırıyor. Üstelik tüm bunları peşin fiyatına 3 taksit, kapıda ödeme ve ücretsiz kargo fırsatlarıyla birlikte sunuyor. Ayrıca kozmetik ürünlerini daha uygun fiyatlarla satın almak istene hanımlar için kampanyalar düzenleyen firma, **Avantaj Kozmetik Hediye Çeki**, **Avantaj Kozmetik İndirim Kuponu**, **Avantaj Kozmetik İndirim Kodu** , [avataj kozmetik kupon kodu ](http://www.guncelkupon.com/avantaj-kozmetik-kupon-kodu/)sunarak kişisel bakım ürünleri alışverişlerinizde ekstra indirimin keyfini çıkarabilirsiniz.
+
+http://media.gelirortaklari.com/brand/files/gelirortaklari/2818/AvantajKozmetik_300x250.jpg
